@@ -1,1 +1,1 @@
-VLSI is an important technology.
+VLSI is an important technology used in modern semiconductor chips.
